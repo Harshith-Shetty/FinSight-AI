@@ -18,7 +18,7 @@ celery[redis]==5.3.6
 redis==5.0.1
 
 # Vector Database
-qdrant-client==1.7.3
+qdrant-client==1.9.0
 
 # LLM Providers
 groq==0.4.1
